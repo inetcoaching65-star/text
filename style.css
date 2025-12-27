@@ -1,0 +1,141 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  font-size: 1.6rem;
+  font-family: "Roboto Slab", serif;
+}
+.body {
+  height: 100px;
+  background-color: rgb(7, 5, 5);
+  border: 1px solid white;
+}
+
+.main-content .body {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* Menu */
+.body .menu1,
+.menu2,
+.menu {
+  display: flex;
+  margin: 0 10px;
+}
+.menu,
+.menu1,
+.menu2 {
+  color: white;
+}
+.menu1 div {
+  margin: 0 20px;
+  font-size: 1.8rem;
+}
+.menu2 div {
+  margin: 0 15px;
+  font-size: 2.5rem;
+}
+.Logo {
+  font-size: 3.5rem;
+  font-family: "Story Script", sans-serif;
+}
+/*  */
+.main-content1 {
+  background-image: linear-gradient(to top, red, black);
+  height: 100vh;
+}
+.body1 .menuone,
+.menutwo {
+  color: white;
+  display: flex;
+}
+.menuone h2 {
+  /* background-color: red; */
+  margin-top: 200px;
+  margin-left: 300px;
+  color: rgb(147, 149, 151);
+}
+.menuoneone h2 {
+  /* background-color: red; */
+  margin-top: 50px;
+  margin-left: 150px;
+  color: rgb(147, 149, 151);
+}
+.animation {
+  font-size: 7rem;
+  display: inline-block;
+  font-family: "Permanent Marker", cursive;
+  color: white;
+
+  white-space: nowrap;
+  overflow: hidden;
+  margin-left: 200px;
+  width: 15ch;
+  animation: typing 2s steps(30) infinite alternate;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 15ch;
+  }
+}
+
+.menutwo .content {
+  font-size: 3rem;
+  margin-top: 40px;
+}
+
+.menuoneone a {
+  text-decoration: none;
+  font-size: 3rem;
+  margin-left: 270px;
+  margin-top: 40px;
+  /* background-color: red; */
+  display: inline-block;
+  padding: 10px;
+  color: rgb(255, 254, 254);
+  border: 2px solid rgb(177, 36, 36);
+  border-radius: 30%;
+  text-shadow: 2px 0px 23px rgba(73, 31, 31, 0.82);
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px,
+    rgba(0, 0, 0, 0.22) 0px 10px 10px;
+  transition: 2s;
+  font-family: "Henny Penny", system-ui;
+}
+.body1 .menuoneone a:hover {
+  transform: scale(1.1);
+  transition: 1s;
+}
+.menutwo {
+  height: 100px;
+  width: 800px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.menutwo div {
+  margin: 0 20px;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 3rem;
+  margin-top: 50px;
+}
+.menutwo .content1 {
+  background-color: black;
+}
+.menutwo .content2 {
+  background-color: rgb(62, 14, 235);
+}
+.menutwo .content3 {
+  background-color: rgb(14, 218, 14);
+}
